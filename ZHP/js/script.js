@@ -77,7 +77,7 @@
             taskStatus
         },
         {
-            content: "Znajdź i odwiedź stoisku SH Północ na jarmarku bożonarodzeniowym",
+            content: "Znajdź i odwiedź stoisko SH Północ na jarmarku bożonarodzeniowym",
             dayNumber: 6,
             taskStatus
         },
