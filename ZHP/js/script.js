@@ -34,7 +34,7 @@
             taskStatus
         },
         {
-            content: "Pobaw się w Mikołaja i przygotuj dla kogoś niespodziankę",
+            content: "Zrób sobie zdjęcie z Mikołajem",
             dayNumber: 5,
             taskStatus
         },
@@ -77,7 +77,7 @@
             taskStatus
         },
         {
-            content: "Wybierz się na jarmark bożonarodzeniowy",
+            content: "Znajdź i odwiedź stoisku SH Północ na jarmarku bożonarodzeniowym",
             dayNumber: 6,
             taskStatus
         },
@@ -128,12 +128,12 @@
             taskStatus
         },
         {
-            content: "Przygotuj lampion na światełko betlejemskie",
+            content: "Weź udział w wigilii szczepu",
             dayNumber: 17,
             taskStatus
         },
         {
-            content: "Ulep bałwana z przyjaciółmi",
+            content: "Weź udział w kolędowaniu gromady",
             dayNumber: 19,
             taskStatus
         },
