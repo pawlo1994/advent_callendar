@@ -77,7 +77,7 @@
             taskStatus
         },
         {
-            content: "Znajdź i odwiedź stoisko SH Północ na jarmarku bożonarodzeniowym",
+            content: "Wybierz się na jarmark bożonarodzeniowy",
             dayNumber: 6,
             taskStatus
         },
@@ -123,7 +123,7 @@
             taskStatus
         },
         {
-            content: "Wybierz się na kolędowanie z przyjaciółmi",
+            content: "Ulep lub narysuj bałwana (w zależności od pogody)",
             dayNumber: 20,
             taskStatus
         },
